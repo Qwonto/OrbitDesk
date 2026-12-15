@@ -1,0 +1,19 @@
+[package]
+name = "orbit-desk"
+version = "0.4.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Orbit Desk — local, read-only CLI agent coordination for Windows"
+publish = false
+
+[dependencies]
+getrandom = "0.3"
+httparse = "1.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = "s"
+codegen-units = 1
+lto = "thin"
+strip = "symbols"

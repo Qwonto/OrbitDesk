@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glass" x1="0.1" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#343960"/><stop offset=".54" stop-color="#161931"/><stop offset="1" stop-color="#090b18"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2=".95" y2=".85">
+      <stop stop-color="#abb4ea"/><stop offset=".38" stop-color="#4f5685"/><stop offset="1" stop-color="#252441"/>
+    </linearGradient>
+    <linearGradient id="ring" x1=".2" y1="0" x2=".75" y2="1">
+      <stop stop-color="#eadaff"/><stop offset="1" stop-color="#9a87fa"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c5e0ff"/><stop offset="1" stop-color="#a0f4e3"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="7" width="242" height="242" rx="60" fill="url(#glass)" stroke="url(#edge)" stroke-width="5"/>
+  <g transform="rotate(-32 128 128)" fill="none">
+    <circle cx="128" cy="128" r="67" stroke="url(#ring)" stroke-width="17"/>
+    <ellipse cx="128" cy="128" rx="108" ry="33" stroke="url(#orbit)" stroke-width="11"/>
+    <circle fill="#eeffff" cx="197" cy="102.7" r="17" stroke="#1b213a" stroke-width="5"/>
+  </g>
+</svg>

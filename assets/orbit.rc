@@ -1,0 +1,27 @@
+1 ICON "assets/orbit.ico"
+1 VERSIONINFO
+ FILEVERSION 0,4,0,0
+ PRODUCTVERSION 0,4,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+ BEGIN
+   BLOCK "StringFileInfo"
+   BEGIN
+     BLOCK "040904B0"
+     BEGIN
+       VALUE "FileDescription", "Orbit Desk - local agent coordinator"
+       VALUE "FileVersion", "0.4.0"
+       VALUE "InternalName", "orbit-desk"
+       VALUE "OriginalFilename", "orbit-desk.exe"
+       VALUE "ProductName", "Orbit Desk"
+       VALUE "ProductVersion", "0.4.0"
+     END
+   END
+   BLOCK "VarFileInfo"
+   BEGIN
+     VALUE "Translation", 0x409, 1200
+   END
+ END

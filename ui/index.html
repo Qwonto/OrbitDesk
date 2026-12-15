@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ru" data-view="compose">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="orbit-token" content="__ORBIT_TOKEN__">
+  <title>Orbit Desk · Команда агентов</title>
+  <link rel="icon" type="image/svg+xml" href="/orbit.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/motion.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <!-- A two-channel normal field for the beveled glass. The red & green
+         channels are neutral in the writing area, folding only its perimeter.
+         feImage uses a self-contained SVG so Windows does not need a bitmap. -->
+    <filter id="glass-lens" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feImage preserveAspectRatio="none" result="edgeMap" href="data:image/svg+xml,
+        %3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 950 245' preserveAspectRatio='none'%3E
+          %3ClinearGradient id='x'%3E
+            %3Cstop stop-color='%23ff0000'/%3E
+            %3Cstop offset='.004' stop-color='%23ea0000'/%3E
+            %3Cstop offset='.01' stop-color='%23a70000'/%3E
+            %3Cstop offset='.02' stop-color='%23800000'/%3E
+            %3Cstop offset='.98' stop-color='%23800000'/%3E
+            %3Cstop offset='.99' stop-color='%23590000'/%3E
+            %3Cstop offset='.996' stop-color='%23160000'/%3E
+            %3Cstop offset='1' stop-color='%23000000'/%3E
+          %3C/linearGradient%3E
+          %3ClinearGradient id='y' x2='0' y2='1'%3E
+            %3Cstop stop-color='%2300ff00'/%3E
+            %3Cstop offset='.015' stop-color='%2300ea00'/%3E
+            %3Cstop offset='.035' stop-color='%2300a700'/%3E
+            %3Cstop offset='.075' stop-color='%23008000'/%3E
+            %3Cstop offset='.925' stop-color='%23008000'/%3E
+            %3Cstop offset='.965' stop-color='%23005900'/%3E
+            %3Cstop offset='.985' stop-color='%23001600'/%3E
+            %3Cstop offset='1' stop-color='%23000000'/%3E
+          %3C/linearGradient%3E
+          %3Crect width='950' height='245' fill='url(%23x)'/%3E
+          %3Crect width='950' height='245' fill='url(%23y)' style='mix-blend-mode:screen'/%3E
+        %3C/svg%3E"/>
+      <feDisplacementMap in="SourceGraphic" in2="edgeMap" xChannelSelector="R" yChannelSelector="G" scale="52"/>
+    </filter>
+    <linearGradient id="platinum" x1="0" x2=".35" y1="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".47" stop-color="#ecf4ff"/>
+      <stop offset=".64" stop-color="#90a5ba"/><stop offset="1" stop-color="#e4edfa"/>
+    </linearGradient>
+    <symbol id="brand" viewBox="0 0 42 42">
+      <g transform="rotate(-32 21 21)" stroke="url(#platinum)">
+        <circle cx="21" cy="21" r="13.8" stroke-width="2.6"/>
+        <ellipse cx="21" cy="21" rx="20" ry="6.8" stroke-width="1.8"/>
+        <circle fill="#fff" stroke="#1b2633" stroke-width=".92" cx="33.4" cy="15.7" r="2.9"/>
+      </g>
+    </symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M7 3v5m7-5v5M4 8h13l-1 5a5 5 0 0 1-5 4h-.5a5 5 0 0 1-5-4zM10.5 17v1.5a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3v-2"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5v14l12-7z"/></symbol>
+    <symbol id="i-exit" viewBox="0 0 24 24"><path d="M12 2v10M6.7 5.7a9 9 0 1 0 10.6 0"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-agent" viewBox="0 0 24 24"><circle cx="9.5" cy="8" r="3.5"/><path d="M2.5 20a7 6 0 0 1 14 0m-1-15.5a3.5 3.5 0 0 1 0 7m2 3a5 5 0 0 1 4 5.5"/></symbol>
+    <symbol id="i-model" viewBox="0 0 24 24"><path d="M12 2.5 21 7.3v9.4L12 21.5 3 16.7V7.3zM3 7.3l9 5 9-5M12 12.3v9.2m-4.5-17L16.5 10"/></symbol>
+    <symbol id="i-skill" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.9L5 21Z"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.5 2"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke-width="2.2"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10h18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5c2.4 1.8 5.5 2.7 8 3.2v5c0 5-2.7 8.1-8 10.8-5.3-2.7-8-5.8-8-10.8v-5c2.5-.5 5.6-1.4 8-3.2zM8.5 11.6l2.4 2.5 4.7-4.8"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14.4 4 9.6 20"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 5.5 9 3l6 2.5L21 3v15.5L15 21l-6-2.5L3 21zM9 3v15.5M15 5.5V21"/></symbol>
+    <symbol id="i-checks" viewBox="0 0 24 24"><path d="m3 7 2 2 4-4M3 16l2 2 4-4m4-7h8m-8 9h8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11" stroke-width="2.2"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 5v5h-5m5 0A8 8 0 1 0 19 16"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+  </svg>
+
+  <!-- Two faces of a continuous glass fold. The scene is static: the material
+       under the controls remains visible even if the animation is paused. -->
+  <svg class="studio" aria-hidden="true" focusable="false" viewBox="0 0 1600 1000" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="facet" x1=".56" x2=".66" y1=".24" y2=".84">
+        <stop stop-color="#8299af" stop-opacity=".04"/>
+        <stop offset=".28" stop-color="#8ca7c2" stop-opacity=".19"/>
+        <stop offset=".49" stop-color="#b3d5f7" stop-opacity=".4"/>
+        <stop offset=".55" stop-color="#a4c0df" stop-opacity=".57"/>
+        <stop offset=".59" stop-color="#a3bfdf" stop-opacity=".32"/>
+        <stop offset=".72" stop-color="#50667d" stop-opacity=".22"/>
+        <stop offset=".91" stop-color="#354253" stop-opacity=".07"/>
+        <stop offset="1" stop-color="#17212d" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="side-light" x1="0" y1="0" x2="1" y2="0">
+        <stop stop-color="#f2f7ff" stop-opacity=".85"/>
+        <stop offset=".14" stop-color="#bacbdd" stop-opacity=".53"/>
+        <stop offset=".29" stop-color="#475b70" stop-opacity="0"/>
+        <stop offset=".67" stop-color="#a4b7ca" stop-opacity="0"/>
+        <stop offset=".85" stop-color="#e1cfbe" stop-opacity=".38"/>
+        <stop offset=".96" stop-color="#fff6e3" stop-opacity=".9"/>
+        <stop offset="1" stop-color="#a69e98" stop-opacity=".3"/>
+      </linearGradient>
+      <linearGradient id="inside" x1=".42" x2=".58" y1=".12" y2=".9">
+        <stop stop-color="#b6ceea" stop-opacity=".46"/>
+        <stop offset=".4" stop-color="#5a748f" stop-opacity=".28"/>
+        <stop offset=".58" stop-color="#121b2c" stop-opacity=".32"/>
+        <stop offset=".71" stop-color="#06080f" stop-opacity=".68"/>
+        <stop offset="1" stop-color="#080c12" stop-opacity=".04"/>
+      </linearGradient>
+      <radialGradient id="pearl" cx="1" cy=".29" r=".38">
+        <stop stop-color="#ffe4c8" stop-opacity=".44"/>
+        <stop offset=".52" stop-color="#b7a294" stop-opacity=".18"/>
+        <stop offset="1" stop-color="#c5a587" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="frost"><feGaussianBlur stdDeviation="13"/></filter>
+      <filter id="focal"><feGaussianBlur stdDeviation="2.4"/></filter>
+      <path id="lip" d="M-100 225C237 971 1115 1082 1700 43"/>
+    </defs>
+    <path d="M-90 36C185 969 1140 1144 1695-60L1706 320C1193 1034 233 1262-98 618Z" fill="url(#facet)" filter="url(#frost)"/>
+    <path d="M-100 225C237 971 1115 1082 1700 43L1710 1000H-100Z" fill="url(#inside)"/>
+    <path d="M-100 225C237 971 1115 1082 1700 43L1710 1000H-100Z" fill="url(#pearl)" opacity=".8"/>
+    <use href="#lip" fill="none" stroke="url(#side-light)" stroke-width="54" opacity=".48" filter="url(#frost)"/>
+    <use href="#lip" fill="none" stroke="url(#side-light)" stroke-width="13" opacity=".48" filter="url(#focal)"/>
+    <use href="#lip" fill="none" stroke="url(#side-light)" stroke-width="2.1"/>
+    <path d="M-150 264C126 978 1241 1137 1750 79" fill="none" stroke="url(#side-light)" stroke-width="20" opacity=".7" filter="url(#frost)"/>
+    <path d="M-150 264C126 978 1241 1137 1750 79" fill="none" stroke="url(#side-light)" stroke-width="1.25" opacity=".47"/>
+  </svg>
+
+  <a class="skip" href="#main">К задаче</a>
+  <header class="header">
+    <div class="brand"><svg class="logo" aria-hidden="true"><use href="#brand"/></svg><span>Orbit <span class="desk">Desk</span></span><span class="build-version" id="buildVersion">__ORBIT_VERSION__</span></div>
+    <nav class="glass" aria-label="Приложение">
+      <button id="recent" class="ghost round" aria-label="Журнал запусков" title="Журнал запусков" aria-haspopup="dialog" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5v5h5m-5 0a9 9 0 1 1 1.5 7M12 7v5l3 2"/></svg><span class="recent-label">Журнал</span>
+      </button>
+      <button id="connections" class="ghost pill" title="Проверить подключения" aria-haspopup="dialog">
+        <span class="dot" id="connectionDot" aria-hidden="true"></span><span class="connections-label">Подключения</span><span class="connections-count" id="connectionsCount">…</span>
+      </button>
+      <button id="toggleMotion" class="ghost round" aria-label="Приостановить анимацию" title="Приостановить анимацию">
+        <svg aria-hidden="true"><use href="#i-pause"/></svg>
+      </button>
+      <button id="exit" class="ghost round" aria-label="Завершить работу Orbit Desk" title="Завершить работу Orbit Desk" aria-haspopup="dialog">
+        <svg aria-hidden="true"><use href="#i-exit"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="intro">
+      <div class="stage" aria-hidden="true">
+        <canvas id="motion-canvas"></canvas>
+      </div>
+      <h1 id="heading" tabindex="-1">Что поручим агентам?</h1>
+    </div>
+    <p id="notice" role="alert" hidden></p>
+    <p id="warning" role="status" hidden></p>
+    <noscript>Для запуска агентов включите JavaScript в браузере.</noscript>
+
+    <section id="compose" aria-label="Новая задача">
+      <form id="composer" class="glass composer" autocomplete="off">
+        <label class="sr" for="prompt">Задача для агентов</label>
+        <textarea id="prompt" name="prompt" placeholder="Опишите задачу и нужный результат…" rows="3" maxlength="12000" spellcheck="false" required aria-describedby="hint"></textarea>
+        <div class="tools">
+          <button type="button" class="control select" id="provider" aria-haspopup="dialog" disabled>
+            <svg aria-hidden="true"><use href="#i-terminal"/></svg><span id="providerName">Подключение</span><svg class="small" aria-hidden="true"><use href="#i-down"/></svg>
+          </button>
+          <button type="button" class="control select" id="model" aria-haspopup="dialog" disabled>
+            <svg aria-hidden="true"><use href="#i-model"/></svg><span id="modelName">Авто</span><svg class="small" aria-hidden="true"><use href="#i-down"/></svg>
+          </button>
+          <button type="button" class="control select" id="agents" aria-haspopup="dialog" disabled>
+            <svg aria-hidden="true"><use href="#i-agent"/></svg><span id="agentCount">До 3</span><svg class="small" aria-hidden="true"><use href="#i-down"/></svg>
+          </button>
+          <button type="button" class="control pill" id="skills" title="Установленные навыки" aria-label="Установленные навыки" aria-haspopup="dialog" disabled>
+            <svg aria-hidden="true"><use href="#i-skill"/></svg><span>Навыки</span>
+          </button>
+          <div class="launch">
+            <kbd>Ctrl ↵</kbd>
+            <button type="submit" class="primary" id="start" title="Запустить (Ctrl + Enter)" aria-keyshortcuts="Control+Enter Meta+Enter" disabled>
+              <span>Запустить</span><svg aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="below" id="hint">
+          <div class="project-controls">
+            <button type="button" id="workspace" class="quiet" aria-haspopup="dialog" disabled>
+              <svg aria-hidden="true"><use href="#i-folder"/></svg><span id="pathLabel">Папка проекта</span>
+            </button>
+            <button type="button" id="projectProfile" class="quiet" aria-haspopup="dialog" disabled>
+              <svg aria-hidden="true"><use href="#i-skill"/></svg><span id="profileLabel">Профиль проекта</span>
+            </button>
+          </div>
+          <div class="mode"><svg aria-hidden="true"><use href="#i-shield"/></svg><span id="modeLabel">Проверяю подключения</span></div>
+        </div>
+      </form>
+      <div class="examples" role="group" aria-label="Примеры задач и сохранённые шаблоны">
+        <button data-example="code" class="ghost pill"><svg aria-hidden="true"><use href="#i-code"/></svg>Ревью кода</button>
+        <button data-example="plan" class="ghost pill"><svg aria-hidden="true"><use href="#i-map"/></svg>План проекта</button>
+        <button data-example="test" class="ghost pill"><svg aria-hidden="true"><use href="#i-checks"/></svg>Сценарии тестирования</button>
+        <button id="templates" class="ghost pill" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-bookmark"/></svg>Мои шаблоны</button>
+      </div>
+    </section>
+
+    <section id="monitor" hidden aria-label="Выполнение задачи">
+      <div class="logbook glass">
+        <div class="monitor-head">
+          <div id="runContext"></div>
+          <div class="monitor-actions">
+            <button class="outline danger" id="cancel" hidden><svg aria-hidden="true"><use href="#i-stop"/></svg><span>Остановить</span></button>
+            <button class="outline" id="edit" hidden>Изменить запрос</button>
+            <button class="primary" id="reset" hidden><svg aria-hidden="true"><use href="#i-plus"/></svg><span>Новая задача</span></button>
+          </div>
+        </div>
+        <details class="original">
+          <summary><svg aria-hidden="true"><use href="#i-down"/></svg><span id="runPrompt"></span></summary>
+          <div id="runProject" class="mono" hidden></div>
+          <div id="fullPrompt"></div>
+        </details>
+        <div id="ledger">
+          <div><svg aria-hidden="true"><use href="#i-time"/></svg>Прошло <span id="elapsed" role="timer"></span></div>
+          <div><svg aria-hidden="true"><use href="#i-activity"/></svg>Последнее событие <span id="lastEvent"></span></div>
+          <button class="outline" id="reconnect" hidden><svg aria-hidden="true"><use href="#i-refresh"/></svg>Обновить статус</button>
+        </div>
+      </div>
+      <article class="result glass" id="result" hidden>
+        <div class="result-head">
+          <h2 id="resultTitle">Результат</h2>
+          <div>
+            <button class="ghost round" id="copy" aria-label="Скопировать результат" title="Скопировать результат"><svg aria-hidden="true"><use href="#i-copy"/></svg></button>
+            <button class="ghost round" id="save" aria-label="Скачать весь отчёт" title="Скачать весь отчёт .txt"><svg aria-hidden="true"><use href="#i-save"/></svg></button>
+          </div>
+        </div>
+        <div class="output" id="summary"></div>
+      </article>
+      <div class="crew glass">
+        <div id="runProgress">
+          <div class="progress-label"><h2 id="progressLabel">Планирование</h2><span id="progressValue"></span></div>
+          <progress id="progress" max="1" aria-labelledby="progressLabel"></progress>
+        </div>
+        <div id="tasks"></div>
+      </div>
+    </section>
+    <section id="closed" hidden><p>Локальный сервер остановлен. Эту вкладку можно закрыть.</p></section>
+  </main>
+
+  <dialog class="glass" id="dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-wrap">
+      <div class="dialog-header">
+        <h2 id="dialogTitle">Подключения</h2>
+        <button id="dismiss" class="ghost round" title="Закрыть" aria-label="Закрыть"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div id="dialogContent"></div>
+      <div id="dialogError" role="alert" hidden></div>
+    </div>
+  </dialog>
+  <div id="status" role="status" aria-live="polite" class="sr"></div>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
